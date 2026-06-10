@@ -1,0 +1,164 @@
+
+    /* ===== GLOBAL ===== */
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+
+    /* ===== NAVBAR ===== */
+    .navbar-custom {
+      background: #07351a;
+    }
+    
+
+    .navbar-custom .nav-link {
+      color: #dfeee6 !important;
+    }
+
+    .navbar-custom .nav-link.active {
+      border-bottom: 2px solid #fff;
+    }
+
+    .btn-success{
+      background-color: #07351a !important;
+    }
+
+
+
+    .about-section {
+  background-color: #f7f5f2;
+}
+
+.letter-spacing {
+  letter-spacing: 2px;
+}
+
+.stat-box {
+  background: #ffffff;
+  border: 1px solid #eee;
+  transition: all 0.3s ease;
+}
+
+.stat-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+h1 span.text-success {
+  color: #3b5f1e !important; /* match your green tone */
+}
+
+
+.form-control {
+  border: 1px solid #e5e5e5;
+  padding: 12px;
+}
+
+.form-control:focus {
+  box-shadow: none;
+  border-color: #07351a;
+}
+
+.shadow-sm {
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05) !important;
+}
+
+        .footer-section {
+      background:#07351A;
+      color:#cfd8c3;
+    }
+    .footer-section a {
+      color:#cfd8c3;
+      text-decoration:none;
+      font-size:14px;
+    }
+    .footer-section a:hover {
+      color:#fff;
+    }
+    .footer-bottom {
+      border-top:1px solid rgba(255,255,255,0.1);
+      font-size:13px;
+    }
+
+
+       .pricing-card {
+            max-width: 500px;
+            border: 1px solid #ddd;
+            border-radius: 12px;
+            overflow: hidden;
+            background: #fff;
+        }
+
+        /* Square tabs */
+        .exp-tabs .nav-link {
+            border-radius: 0;
+            height: 85px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-weight: 600;
+            color: #1b1b1b;
+            border-right: 1px solid #ddd;
+            background: #fff;
+        }
+
+        .exp-tabs .nav-item:last-child .nav-link {
+            border-right: 0;
+        }
+
+        .exp-tabs .nav-link.active {
+            background: #e9dff2;
+            color: #003366;
+        }
+
+        .pricing-body {
+            background: #eef2f1;
+            padding: 35px 20px;
+            text-align: center;
+        }
+
+        .price {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #06164d;
+            line-height: 1;
+        }
+
+        .month {
+            font-size: 2rem;
+            color: #7b4f00;
+            margin-top: 10px;
+        }
+
+        .buy-btn {
+            background: #01411c;
+            border: none;
+            border-radius: 50px;
+            padding: 14px;
+            color: #fff;
+            font-size: 20px;
+            width: 100%;
+            margin-top: 30px;
+        }
+
+        .buy-btn:hover {
+            background: #02662c;
+        }
+
+        .payment-security {
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    background: #fff;
+    padding: 14px 20px;
+}
+
+.payment-security i {
+    color: #6c757d;
+    font-size: 18px;
+}
+
+.payment-security span {
+    color: #6c757d;
+    font-size: 15px;
+    font-weight: 500;
+}
